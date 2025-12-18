@@ -1,1 +1,1 @@
-web: python app.py
+web: gunicorn 'src.app:create_app()'
